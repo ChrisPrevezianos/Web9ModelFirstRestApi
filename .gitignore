@@ -1,0 +1,14 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# App settings
+**/appsettings.Development.json
+**/appsettings.Production.json
+
+.vs/
+
+# Build output
+**/bin/
+**/obj/
